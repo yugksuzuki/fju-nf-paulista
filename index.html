@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Doe sua Nota Fiscal Paulista · FJU + Instituto Mão Dupla</title>
+<meta name="description" content="Passo a passo para doar os créditos da Nota Fiscal Paulista ao Instituto Mão Dupla, parceiro da Força Jovem Universal. Custo zero, cadastro uma vez só.">
+<meta name="theme-color" content="#0B1530">
+<meta property="og:title" content="Sua nota vira aula · Nota Fiscal Paulista">
+<meta property="og:description" content="Em 5 passos, doe os créditos da Nota Fiscal Paulista ao Instituto Mão Dupla. Custo zero pra você.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<script>document.documentElement.classList.replace('no-js','js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="marca">
+    <span class="marca__fju">FJU</span>
+    <span class="marca__x" aria-hidden="true">×</span>
+    <span class="marca__inst"><span class="so-largo">Instituto </span>Mão Dupla</span>
+  </div>
+  <div class="topo__dir">
+    <button class="ouvir" id="ouvir" type="button" aria-label="Ouvir esta tela em voz alta"><span aria-hidden="true">🔊</span> Ouvir</button>
+    <p class="contador" aria-live="polite"><span id="atual">1</span>/<span id="total">10</span></p>
+  </div>
+</header>
+
+<nav class="progresso" aria-label="Etapas do percurso">
+  <ol id="trilha"></ol>
+</nav>
+
+<main id="pista" class="pista" tabindex="-1">
+
+  <!-- 0 · CAPA -->
+  <section class="slide slide--capa" data-titulo="Início" aria-label="Início">
+    <div class="cupom">
+      <p class="selo">Manual de 2 minutos</p>
+      <h1>Sua nota<br>vira <em>aula.</em></h1>
+      <p class="lead">Doe os créditos da <strong>Nota Fiscal Paulista</strong> para o Instituto Mão Dupla, parceiro da Força Jovem Universal. Você não paga nada e faz o cadastro uma vez só.</p>
+      <ul class="fatos">
+        <li><b>R$ 0</b><span>de custo pra você</span></li>
+        <li><b>1×</b><span>cadastro só</span></li>
+        <li><b>5</b><span>passos</span></li>
+      </ul>
+      <button class="btn btn--primario" data-ir="proximo">Começar o percurso <span aria-hidden="true">→</span></button>
+      <a class="link-video" href="https://youtu.be/O8CChduIA6A" target="_blank" rel="noopener">▶ Prefere ver? Assista o vídeo (3 min)</a>
+    </div>
+  </section>
+
+  <!-- 1 · POR QUÊ -->
+  <section class="slide" data-titulo="Por quê" aria-label="Por que doar">
+    <div class="cupom">
+      <p class="selo">Antes de tudo</p>
+      <h2>Por que vale a pena?</h2>
+      <ul class="lista-razoes">
+        <li><span class="ico" aria-hidden="true">×200</span><div><b>Rende muito mais lá do que aqui.</b> Segundo o instituto, o crédito pode valer até 200 vezes mais para a entidade do que para o consumidor.</div></li>
+        <li><span class="ico" aria-hidden="true">R$0</span><div><b>Não sai do seu bolso.</b> Você só deixa de resgatar o crédito daquelas compras.</div></li>
+        <li><span class="ico" aria-hidden="true">🎟</span><div><b>Você continua nos sorteios.</b> Os cupons doados geram bilhetes pra você e pra entidade.</div></li>
+        <li><span class="ico" aria-hidden="true">🥋</span><div><b>Vira aula de verdade.</b> Jiu-jitsu, música, cursinho e capacitação gratuitos no Brás, em São Paulo.</div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 · PREPARO -->
+  <section class="slide" data-titulo="Preparo" aria-label="O que você precisa ter em mãos">
+    <div class="cupom">
+      <p class="selo">Separe isto</p>
+      <h2>O que você precisa ter em mãos</h2>
+      <ul class="checklist">
+        <li><label><input type="checkbox" data-check="cpf"> <span>Seu <b>CPF</b> e a senha que você já usa (ou sua conta <b>gov.br</b>)</span></label></li>
+        <li><label><input type="checkbox" data-check="nivel"> <span>Conta gov.br no nível <b>prata</b> ou <b>ouro</b></span></label></li>
+        <li><label><input type="checkbox" data-check="cel"> <span>Celular com o app da Nota Fiscal Paulista, ou o site aberto</span></label></li>
+      </ul>
+      <div class="aviso">
+        <p><b>Atenção:</b> se sua conta gov.br estiver no nível <b>bronze</b>, você vai precisar validar seus dados antes. A próxima tela mostra como, junto com outros problemas comuns de login.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- 3 · AJUDA GOV.BR -->
+  <section class="slide" data-titulo="Ajuda" data-id="ajuda" aria-label="Travou no gov.br? Soluções">
+    <div class="cupom">
+      <p class="selo selo--alerta">Travou no login?</p>
+      <h2>Problemas com o gov.br e como resolver</h2>
+      <p class="dica">Toque no seu caso. Se nada der errado com você, é só passar para o lado.</p>
+
+      <details class="problema">
+        <summary><span class="problema__n">1</span>Não tenho conta gov.br ou nunca soube a senha</summary>
+        <div class="problema__corpo">
+          <p><b>O que é:</b> você nunca criou a conta, ou alguém criou por você e você não sabe a senha.</p>
+          <ol>
+            <li>Abra <b>acesso.gov.br</b> ou o <b>app gov.br</b> e digite seu CPF.</li>
+            <li>Se ainda não existir conta, o próprio sistema oferece <b>criar a conta</b>. Siga as telas.</li>
+            <li>Se a conta já existir, siga o caso 2 (“Esqueci minha senha”).</li>
+          </ol>
+          <p class="atalho">Tem a senha antiga da própria Nota Fiscal Paulista? No site da NFP também dá pra entrar com <b>CPF + essa senha</b>.</p>
+          <a class="btn btn--secundario btn--mini" href="https://acesso.gov.br" target="_blank" rel="noopener">Abrir acesso.gov.br ↗</a>
+        </div>
+      </details>
+
+      <details class="problema">
+        <summary><span class="problema__n">2</span>Esqueci a senha do gov.br</summary>
+        <div class="problema__corpo">
+          <ol>
+            <li>Em <b>acesso.gov.br</b>, digite o CPF e toque em <b>Continuar</b>.</li>
+            <li>Na tela da senha, toque em <b>Esqueci minha senha</b>.</li>
+            <li>Escolha uma das formas de recuperar:
+              <ul>
+                <li><b>Reconhecimento facial</b> pelo app gov.br</li>
+                <li><b>Banco credenciado</b> / internet banking</li>
+                <li><b>E-mail</b> cadastrado na conta</li>
+                <li><b>Celular</b> cadastrado na conta</li>
+              </ul>
+            </li>
+            <li>Crie a senha nova e volte para o Passo 1.</li>
+          </ol>
+          <p class="atalho">Nenhuma opção funcionou? O gov.br tem atendimento presencial (Balcão gov.br) e formulário de atendimento.</p>
+          <a class="btn btn--secundario btn--mini" href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/recuperar-senha-da-conta-gov.br" target="_blank" rel="noopener">Guia oficial: recuperar senha ↗</a>
+        </div>
+      </details>
+
+      <details class="problema">
+        <summary><span class="problema__n">3</span>Pede um código e não tenho o autenticador</summary>
+        <div class="problema__corpo">
+          <p><b>O que é:</b> sua conta tem <b>verificação em duas etapas</b>. O código só é gerado no app gov.br do celular onde ela foi ligada. Não chega por SMS nem e-mail. Se você trocou de celular ou apagou o app, perdeu esse vínculo.</p>
+          <ol>
+            <li>Na tela que pede o código, toque em <b>Estou com dificuldade para gerar o código</b>.</li>
+            <li>Toque em <b>Iniciar recuperação</b> e siga uma das opções que aparecerem.</li>
+            <li>Se não der, peça para desativar a verificação pelo <b>formulário oficial</b> (botão abaixo).</li>
+          </ol>
+          <p class="atalho"><b>Pra não acontecer de novo:</b> antes de trocar de celular, no app gov.br vá em <b>Segurança da conta › Verificação em duas etapas › Desabilitar</b>.</p>
+          <a class="btn btn--secundario btn--mini" href="https://atendimento.servicos.gov.br/pt/desativar-verificacao-em-duas-etapas" target="_blank" rel="noopener">Formulário: desativar duas etapas ↗</a>
+        </div>
+      </details>
+
+      <details class="problema">
+        <summary><span class="problema__n">4</span>Minha conta é bronze (precisa prata ou ouro)</summary>
+        <div class="problema__corpo">
+          <p><b>O que é:</b> a doação exige conta <b>prata</b> ou <b>ouro</b>. Bronze é o nível de quem só fez o cadastro básico.</p>
+          <ol>
+            <li>Abra o <b>app gov.br</b>, entre com CPF e senha e toque em <b>Aumentar nível</b>.</li>
+            <li>Escolha um caminho:
+              <ul>
+                <li><b>Prata pelo banco:</b> valide pelo internet banking de um banco credenciado.</li>
+                <li><b>Prata pela CNH:</b> reconhecimento facial, conferido com a foto da sua carteira de motorista.</li>
+                <li><b>Ouro:</b> reconhecimento facial conferido com a biometria da Justiça Eleitoral (título de eleitor).</li>
+              </ul>
+            </li>
+            <li>Leva poucos minutos. Depois, volte para o Passo 1.</li>
+          </ol>
+          <a class="btn btn--secundario btn--mini" href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/duvidas-para-aumentar-o-nivel-da-conta-gov.br" target="_blank" rel="noopener">Guia oficial: aumentar nível ↗</a>
+        </div>
+      </details>
+
+      <p class="dica dica--rodape">Ainda travado? <a href="https://wa.me/5511982169165?text=Ol%C3%A1!%20Estou%20com%20dificuldade%20no%20gov.br%20para%20doar%20a%20Nota%20Fiscal%20Paulista%20ao%20Instituto%20M%C3%A3o%20Dupla." target="_blank" rel="noopener">Chame o instituto no WhatsApp</a>.</p>
+    </div>
+  </section>
+
+  <!-- 4 · PASSO 1 -->
+  <section class="slide" data-titulo="Passo 1" aria-label="Passo 1: entre no sistema">
+    <div class="cupom">
+      <p class="selo selo--passo">Passo 1 de 5</p>
+      <h2>Entre na Nota Fiscal Paulista</h2>
+      <p>Baixe o <b>app da Nota Fiscal Paulista</b> ou abra o site. Entre com seu CPF e senha, ou com a sua conta gov.br.</p>
+      <div class="acoes">
+        <a class="btn btn--secundario" href="https://portal.fazenda.sp.gov.br/servicos/nfp/" target="_blank" rel="noopener">Abrir o site da NFP ↗</a>
+      </div>
+      <p class="dica">Ainda não tem cadastro? No mesmo site dá pra fazer o cadastro de pessoa física.</p>
+      <button class="btn btn--feito" data-feito>Pronto, entrei ✓</button>
+      <button class="link-recomecar" data-ir="ajuda" type="button">Não consegui entrar → ver soluções</button>
+    </div>
+  </section>
+
+  <!-- 4 · PASSO 2 -->
+  <section class="slide" data-titulo="Passo 2" aria-label="Passo 2: abra Entidades">
+    <div class="cupom">
+      <p class="selo selo--passo">Passo 2 de 5</p>
+      <h2>Vá em “Entidades”</h2>
+      <p>No menu, siga este caminho:</p>
+      <ol class="caminho">
+        <li>Menu</li>
+        <li>Entidades</li>
+        <li class="caminho__alvo">Doação de cupons com CPF (automática)</li>
+      </ol>
+      <p class="dica">É aqui que tudo acontece: escolhendo a doação automática, toda compra com CPF já vira crédito para o instituto.</p>
+      <button class="btn btn--feito" data-feito>Achei a tela ✓</button>
+    </div>
+  </section>
+
+  <!-- 5 · PASSO 3 -->
+  <section class="slide" data-titulo="Passo 3" aria-label="Passo 3: digite o CNPJ">
+    <div class="cupom">
+      <p class="selo selo--passo">Passo 3 de 5</p>
+      <h2>Digite o CNPJ do instituto</h2>
+      <div class="cnpj">
+        <span class="cnpj__rotulo">CNPJ do Instituto Mão Dupla</span>
+        <output id="cnpj" class="cnpj__numero">12.591.779/0001-46</output>
+        <button class="btn btn--copiar" id="copiar" type="button">Copiar CNPJ</button>
+      </div>
+      <p>Antes de confirmar, <b>confira se aparece o nome “Instituto Mão Dupla”</b> na tela.</p>
+      <button class="btn btn--feito" data-feito>Apareceu o nome ✓</button>
+    </div>
+  </section>
+
+  <!-- 6 · PASSO 4 -->
+  <section class="slide" data-titulo="Passo 4" aria-label="Passo 4: escolha o período e confirme">
+    <div class="cupom">
+      <p class="selo selo--passo">Passo 4 de 5</p>
+      <h2>Escolha o período e confirme</h2>
+      <p>Selecione o período da doação. Deixando <b>por tempo indeterminado</b>, ela vale até você mudar e você não precisa voltar aqui todo mês.</p>
+      <div class="coracao" aria-hidden="true">♥</div>
+      <p class="frase">Pronto: somos sua <b>entidade do coração</b>.</p>
+      <button class="btn btn--feito" data-feito>Confirmei ✓</button>
+    </div>
+  </section>
+
+  <!-- 7 · PASSO 5 -->
+  <section class="slide" data-titulo="Passo 5" aria-label="Passo 5: peça CPF na nota">
+    <div class="cupom">
+      <p class="selo selo--passo">Passo 5 de 5</p>
+      <h2>Daqui pra frente, é só isso</h2>
+      <div class="balao balao--caixa">“Nota fiscal paulista?”</div>
+      <div class="balao balao--voce">“Sim, CPF na nota.”</div>
+      <p>Em qualquer compra no estado de São Paulo. O crédito daquela nota vai direto para o instituto e você não precisa guardar cupom de papel.</p>
+      <details class="extra">
+        <summary>E as notas sem CPF?</summary>
+        <p>Cupom emitido sem CPF também pode ser doado: no app da Nota Fiscal Paulista, fotografe o QR Code do cupom e escolha a entidade.</p>
+      </details>
+      <button class="btn btn--feito" data-feito>Entendi ✓</button>
+    </div>
+  </section>
+
+  <!-- 8 · FIM -->
+  <section class="slide slide--fim" data-titulo="Pronto" aria-label="Percurso concluído">
+    <div class="cupom">
+      <p class="selo">Percurso concluído</p>
+      <h2 class="titulo-fim">Obrigado!<br><em>Mão dupla.</em></h2>
+      <p class="lead">Quem recebe apoio ganha novas possibilidades. Quem ajuda passa a fazer parte da transformação.</p>
+      <p id="resumo" class="resumo"></p>
+      <div class="acoes acoes--coluna">
+        <a class="btn btn--primario" id="compartilhar" href="#" target="_blank" rel="noopener">Mandar pra um amigo no WhatsApp</a>
+        <a class="btn btn--secundario" href="https://wa.me/5511982169165?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20doar%20a%20Nota%20Fiscal%20Paulista%20para%20o%20Instituto%20M%C3%A3o%20Dupla." target="_blank" rel="noopener">Ficou dúvida? Fale com o instituto</a>
+        <a class="btn btn--secundario" href="https://institutomaodupla.org" target="_blank" rel="noopener">Conhecer o Instituto Mão Dupla ↗</a>
+      </div>
+      <button class="link-recomecar" data-ir="inicio" type="button">↺ Recomeçar o percurso</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="navegacao">
+  <button class="nav-btn" id="voltar" type="button" aria-label="Etapa anterior">← Voltar</button>
+  <p class="nav-dica"><span class="mao" aria-hidden="true">👆</span> arraste para o lado</p>
+  <button class="nav-btn nav-btn--prox" id="avancar" type="button" aria-label="Próxima etapa">Próximo →</button>
+</footer>
+
+<canvas id="festa" class="festa" aria-hidden="true"></canvas>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
