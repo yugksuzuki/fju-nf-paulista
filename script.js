@@ -430,6 +430,10 @@
     setTimeout(() => { pista.scrollTo({ left: 0 }); setTimeout(() => (pista.style.scrollSnapType = ''), 500); }, 450);
   }, 4500);
 
+  // aviso de sistema fora do ar (data informada na tela de login da NFP)
+  const agora = Date.now();
+  if (agora >= Date.parse('2026-12-14T23:00:00-03:00') && agora < Date.parse('2027-01-04T13:00:00-03:00')) $('#aviso-fora').hidden = false;
+
   pintar();
   animarEntrada(slides[0]);
 })();

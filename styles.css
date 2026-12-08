@@ -348,3 +348,9 @@ p { line-height: 1.55; margin: 0 0 14px; }
   .pista { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+.formas { list-style: none; padding: 0; margin: 4px 0 14px; display: grid; gap: 8px; }
+.formas li { background: var(--creme); padding: 12px 14px; border-left: 4px solid var(--azul); font-size: .95rem; line-height: 1.45; }
+.instrucao a { color: var(--marinho); font-weight: 700; }
+.aviso--fora { margin-bottom: 14px; }
+.aviso[hidden] { display: none; }
